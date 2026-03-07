@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Audio working files
+*.tmp.wav
+lime_alarm_*.wav
+lime_alarm_*.mp3
+lime_alarm_*.m4r
+lime_alarm_*.ogg
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

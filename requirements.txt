@@ -1,0 +1,7 @@
+numpy
+scipy
+soundfile
+
+# ffmpeg is required for MP3, M4R, and OGG output.
+# Install via Homebrew: brew install ffmpeg
+# Or via your system package manager.
